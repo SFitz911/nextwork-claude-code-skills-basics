@@ -1,0 +1,20 @@
+$ bash tests/run.sh && test -s docs/claude-code-session.md && grep -q 'Tool call' docs/claude-code-session.md && echo 'OK live Claude Code transcript present'
+
+suggested: feat(src): update calc.py
+suggested: fix(src): update calc.py
+suggested: docs(root): update README.md
+## 2026-12-02 (since v0.1.0)
+
+### Features
+- **calc**: add total() (11672d5)
+
+### Fixes
+- **calc**: ignore None values (5839f9c)
+
+### Docs
+- usage section (367e8c1)
+ALL SKILL CHECKS PASSED
+OK live Claude Code transcript present
+formatted /tmp/tmp.sTSO7GnFDF/src/messy.py. Tip: run /smart-commit when this change is done.
+
+[exit code 0]
